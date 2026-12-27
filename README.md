@@ -1,5 +1,10 @@
 # KINETIC — Human Activity Recognition Studio (Redesigned)
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 Day 16 of the 60-Day End-of-Year Project Marathon.
 
 ## What's changed
